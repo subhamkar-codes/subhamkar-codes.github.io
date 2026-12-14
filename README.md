@@ -1,2 +1,14 @@
-# subhamkar-codes.github.io
-	Personal developer portfolio website
+subhamkar-codes.github.io/
+│
+├── index.html
+├── README.md
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── assets/
+    ├── images/
+    └── icons/
