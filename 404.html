@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#090909">
+    <meta name="robots" content="noindex, follow">
+
+    <title>404 | Page Not Found - Subham Kar</title>
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+
+    <style>
+        /* =========================================
+           404 ERROR PAGE
+           DESIGN: DARK SWISS BRUTALISM
+        ========================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px;
+
+            background: #090909;
+            color: #F2F2F2;
+
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* BACKGROUND GRID */
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+
+            background-size: 60px 60px;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* MAIN CONTAINER */
+
+        .error-container {
+            width: min(850px, 100%);
+            text-align: center;
+        }
+
+        /* ERROR LABEL */
+
+        .error-label {
+            margin-bottom: 25px;
+
+            color: #C6FF4D;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 4px;
+        }
+
+        /* ERROR NUMBER */
+
+        .error-number {
+            font-size: clamp(160px, 28vw, 320px);
+            font-weight: 900;
+            line-height: 0.85;
+            letter-spacing: -15px;
+
+            color: #F2F2F2;
+        }
+
+        .error-number span {
+            color: #C6FF4D;
+        }
+
+        /* MESSAGE */
+
+        .error-title {
+            margin-top: 45px;
+
+            font-size: clamp(30px, 5.5vw, 56px);
+            font-weight: 900;
+            letter-spacing: -2px;
+        }
+
+        .error-description {
+            max-width: 520px;
+            margin: 20px auto 35px;
+
+            color: #888;
+            font-size: 17px;
+            line-height: 1.9;
+        }
+
+        /* HOME BUTTON */
+
+        .home-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+
+            padding: 18px 28px;
+
+            background: #C6FF4D;
+            border: 1px solid #C6FF4D;
+
+            color: #090909;
+            text-decoration: none;
+
+            font-size: 14px;
+            font-weight: 900;
+            letter-spacing: 1px;
+
+            transition: all 0.3s ease;
+        }
+
+        .home-button:hover {
+            background: transparent;
+            color: #C6FF4D;
+            transform: translateY(-4px);
+        }
+
+        .home-button span {
+            font-size: 20px;
+        }
+
+        .home-button:focus-visible {
+            outline: 2px solid #C6FF4D;
+            outline-offset: 5px;
+        }
+
+        /* FOOTER */
+
+        .error-footer {
+            position: absolute;
+            bottom: 30px;
+
+            color: #555;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-align: center;
+        }
+
+        .error-footer span {
+            color: #C6FF4D;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 20px;
+            }
+
+            .error-label {
+                font-size: 12px;
+            }
+
+            .error-number {
+                font-size: clamp(130px, 32vw, 190px);
+                letter-spacing: -8px;
+            }
+
+            .error-title {
+                margin-top: 35px;
+                font-size: 29px;
+            }
+
+            .error-description {
+                font-size: 15px;
+            }
+
+            .home-button {
+                padding: 16px 22px;
+                font-size: 12px;
+            }
+
+            .error-footer {
+                bottom: 20px;
+                font-size: 10px;
+                letter-spacing: 1px;
+            }
+
+        }
+
+        /* REDUCED MOTION */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            .home-button {
+                transition: none;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <main class="error-container">
+
+        <p class="error-label">
+            ERROR / 404
+        </p>
+
+        <h1 class="error-number">
+            4<span>0</span>4
+        </h1>
+
+        <h2 class="error-title">
+            THIS PAGE DOESN'T EXIST.
+        </h2>
+
+        <p class="error-description">
+            Looks like you've wandered into an unknown part
+            of the internet. The page you're looking for
+            might have been moved, deleted, or never existed.
+        </p>
+
+        <a href="index.html" class="home-button">
+            BACK TO HOMEPAGE <span>↗</span>
+        </a>
+
+    </main>
+
+    <footer class="error-footer">
+
+        © <span>SUBHAM KAR</span> / LOST IN THE SYSTEM.
+
+    </footer>
+
+</body>
+
+</html>
