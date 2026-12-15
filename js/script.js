@@ -131,49 +131,38 @@ if ("IntersectionObserver" in window) {
    4. BACK TO TOP BUTTON
 ========================================= */
 
-const backToTopButton = document.createElement("button");
+const backToTopButton = document.getElementById("back-to-top");
 
-backToTopButton.id = "back-to-top";
-backToTopButton.type = "button";
-backToTopButton.textContent = "↑";
+if (backToTopButton) {
 
-backToTopButton.setAttribute(
-    "aria-label",
-    "Back to top"
-);
+    function toggleBackToTop() {
 
-document.body.appendChild(backToTopButton);
+        if (window.scrollY > 400) {
+            backToTopButton.classList.add("visible");
+        } else {
+            backToTopButton.classList.remove("visible");
+        }
 
-
-function toggleBackToTop() {
-
-    if (window.scrollY > 400) {
-        backToTopButton.classList.add("visible");
-    } else {
-        backToTopButton.classList.remove("visible");
     }
 
-}
+    window.addEventListener(
+        "scroll",
+        toggleBackToTop,
+        { passive: true }
+    );
 
+    backToTopButton.addEventListener("click", () => {
 
-window.addEventListener(
-    "scroll",
-    toggleBackToTop,
-    { passive: true }
-);
+        window.scrollTo({
+            top: 0,
+            behavior: prefersReducedMotion ? "auto" : "smooth"
+        });
 
-
-backToTopButton.addEventListener("click", () => {
-
-    window.scrollTo({
-        top: 0,
-        behavior: prefersReducedMotion ? "auto" : "smooth"
     });
 
-});
+    toggleBackToTop();
 
-
-toggleBackToTop();
+}
 
 
 /* =========================================
@@ -359,6 +348,7 @@ if (
         addTerminalLine("github     - GitHub profile");
         addTerminalLine("leetcode   - LeetCode profile");
         addTerminalLine("codechef   - CodeChef profile");
+        addTerminalLine("hackerrank - HackerRank profile");
         addTerminalLine("contact    - Contact information");
         addTerminalLine("date       - Current date");
         addTerminalLine("history    - Previous commands");
@@ -524,6 +514,17 @@ if (
                 addTerminalLink(
                     "CodeChef - subham_learns",
                     "https://www.codechef.com/users/subham_learns"
+                );
+
+                break;
+
+            case "hackerrank":
+
+                addTerminalLine("Opening HackerRank profile...");
+
+                addTerminalLink(
+                    "HackerRank - karsubham669",
+                    "https://www.hackerrank.com/profile/karsubham669"
                 );
 
                 break;
@@ -850,7 +851,7 @@ if (hasFinePointer && !prefersReducedMotion) {
 
 
 /* =========================================
-   7. COMMAND PALETTE
+   9. COMMAND PALETTE
 ========================================= */
 
 const commandPalette = document.getElementById("command-palette");
@@ -1059,6 +1060,28 @@ function executePaletteCommand(item) {
 
             break;
 
+
+        case "codechef":
+
+            window.open(
+                "https://www.codechef.com/users/subham_learns",
+                "_blank",
+                "noopener,noreferrer"
+            );
+
+            break;
+
+
+        case "hackerrank":
+
+            window.open(
+                "https://www.hackerrank.com/profile/karsubham669",
+                "_blank",
+                "noopener,noreferrer"
+            );
+
+            break;
+
     }
 
 }
@@ -1181,8 +1204,9 @@ document.addEventListener("keydown", (event) => {
    COMMAND PALETTE COMPLETE
 ========================================= */
 
+
 /* =========================================
-   8. COPY EMAIL TO CLIPBOARD
+   10. COPY EMAIL TO CLIPBOARD
 ========================================= */
 
 const copyEmailButton = document.getElementById("copy-email");
