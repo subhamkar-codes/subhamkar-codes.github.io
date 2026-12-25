@@ -366,9 +366,9 @@ if (
 
         addTerminalLine("Name: Subham Kar");
         addTerminalLine("Education: BCA Student at SOA University (ITER)");
-        addTerminalLine("Focus: Java backend, expanding toward full-stack engineering");
+        addTerminalLine("Career direction: Software Development Engineer | Full-Stack Engineering");
         addTerminalLine("Long-term direction: secure applied AI integration");
-        addTerminalLine("Goal: Aspiring Software Development Engineer");
+        addTerminalLine("Goal: Build complete, reliable software products");
         addTerminalLine("Philosophy: Learn. Build. Break. Understand.");
 
     }
@@ -381,8 +381,8 @@ if (
         addTerminalLine("TECHNICAL SKILLS", "terminal-green");
 
         addTerminalLine("Languages: Java, C, SQL");
-        addTerminalLine("Backend: Spring Boot, JDBC, MySQL, REST API foundations");
-        addTerminalLine("Frontend foundations: HTML, CSS, JavaScript, Thymeleaf");
+        addTerminalLine("Backend: Java, Spring Boot, JDBC, MySQL, REST API foundations");
+        addTerminalLine("Full-stack foundations: HTML, CSS, JavaScript, Thymeleaf");
         addTerminalLine("Tools: Git, GitHub, Maven, IntelliJ IDEA, VS Code");
         addTerminalLine("Next on roadmap: React, Docker, secure AI API integration", "terminal-muted");
 
@@ -417,9 +417,9 @@ if (
     function showRoadmap() {
 
         addTerminalLine("ENGINEERING DIRECTION", "terminal-green");
-        addTerminalLine("1. Current: Java backend, DSA, SQL, Spring Boot, REST and testing.");
-        addTerminalLine("2. Next: frontend foundations, React and full-stack applications.");
-        addTerminalLine("3. Later: secure LLM APIs, embeddings, retrieval and RAG.");
+        addTerminalLine("1. Foundation: programming, DSA, OOP, SQL, web and software engineering fundamentals.");
+        addTerminalLine("2. Full-stack: Java/Spring backend, frontend foundations, React and complete applications.");
+        addTerminalLine("3. Applied AI: secure LLM APIs, embeddings, retrieval, RAG and evaluation.");
         addTerminalLine("Roadmap items are learning targets, not claimed current skills.", "terminal-muted");
 
     }
