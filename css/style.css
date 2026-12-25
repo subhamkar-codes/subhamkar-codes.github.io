@@ -471,6 +471,101 @@ a {
 }
 
 
+
+
+/* =========================================
+   ENGINEERING DIRECTION SECTION
+========================================= */
+
+.direction-section {
+    max-width: 1400px;
+    margin: auto;
+    padding: 120px 7%;
+    border-top: 1px solid #303030;
+}
+
+.direction-intro {
+    max-width: 760px;
+    margin-top: -25px;
+    margin-bottom: 45px;
+    color: #A3A3A3;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.direction-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.direction-card {
+    min-height: 360px;
+    padding: 30px;
+    background: #111111;
+    border: 1px solid #303030;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.direction-card:hover {
+    border-color: #C6FF4D;
+    transform: translateY(-5px);
+}
+
+.direction-current {
+    border-color: #667D35;
+}
+
+.direction-number {
+    color: #929292;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.direction-status {
+    margin-top: 28px;
+    color: #C6FF4D;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.direction-card h3 {
+    margin-top: 12px;
+    font-size: clamp(30px, 3vw, 43px);
+    line-height: 0.98;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.direction-description {
+    margin-top: 22px;
+    color: #A3A3A3;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.direction-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+.direction-tags span {
+    padding: 7px 10px;
+    background: #1B1B1B;
+    border: 1px solid #303030;
+    color: #B0B0B0;
+    font-size: 11px;
+}
+
+
 /* =========================================
    10. PROJECTS SECTION
 ========================================= */
@@ -934,7 +1029,8 @@ a {
     }
 
     .skills-grid,
-    .achievements-grid {
+    .achievements-grid,
+    .direction-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
@@ -950,6 +1046,10 @@ a {
 ========================================= */
 
 @media (max-width: 800px) {
+
+    .direction-grid {
+        grid-template-columns: 1fr;
+    }
 
     .navbar {
         flex-wrap: wrap;
@@ -2175,3 +2275,20 @@ body.has-custom-cursor .cursor-outline {
 
 }
 
+
+
+@media (max-width: 600px) {
+    .direction-section {
+        padding: 85px 7%;
+    }
+
+    .direction-intro {
+        margin-top: -15px;
+        font-size: 14px;
+    }
+
+    .direction-card {
+        min-height: 320px;
+        padding: 25px;
+    }
+}

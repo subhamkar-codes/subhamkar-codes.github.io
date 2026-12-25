@@ -349,6 +349,7 @@ if (
         addTerminalLine("leetcode   - LeetCode profile");
         addTerminalLine("codechef   - CodeChef profile");
         addTerminalLine("hackerrank - HackerRank profile");
+        addTerminalLine("roadmap    - Engineering direction");
         addTerminalLine("contact    - Contact information");
         addTerminalLine("date       - Current date");
         addTerminalLine("history    - Previous commands");
@@ -365,7 +366,8 @@ if (
 
         addTerminalLine("Name: Subham Kar");
         addTerminalLine("Education: BCA Student at SOA University (ITER)");
-        addTerminalLine("Focus: Java and Backend Development");
+        addTerminalLine("Focus: Java backend, expanding toward full-stack engineering");
+        addTerminalLine("Long-term direction: secure applied AI integration");
         addTerminalLine("Goal: Aspiring Software Development Engineer");
         addTerminalLine("Philosophy: Learn. Build. Break. Understand.");
 
@@ -379,10 +381,10 @@ if (
         addTerminalLine("TECHNICAL SKILLS", "terminal-green");
 
         addTerminalLine("Languages: Java, C, SQL");
-        addTerminalLine("Backend: Spring Boot, Spring Data JPA, JDBC");
-        addTerminalLine("Database: MySQL");
-        addTerminalLine("Frontend: HTML, CSS, JavaScript, Thymeleaf");
-        addTerminalLine("Tools: Git, GitHub, Maven, IntelliJ IDEA");
+        addTerminalLine("Backend: Spring Boot, JDBC, MySQL, REST API foundations");
+        addTerminalLine("Frontend foundations: HTML, CSS, JavaScript, Thymeleaf");
+        addTerminalLine("Tools: Git, GitHub, Maven, IntelliJ IDEA, VS Code");
+        addTerminalLine("Next on roadmap: React, Docker, secure AI API integration", "terminal-muted");
 
     }
 
@@ -406,6 +408,19 @@ if (
         );
 
         addTerminalLine("More projects coming soon.", "terminal-muted");
+
+    }
+
+
+    /* ROADMAP COMMAND */
+
+    function showRoadmap() {
+
+        addTerminalLine("ENGINEERING DIRECTION", "terminal-green");
+        addTerminalLine("1. Current: Java backend, DSA, SQL, Spring Boot, REST and testing.");
+        addTerminalLine("2. Next: frontend foundations, React and full-stack applications.");
+        addTerminalLine("3. Later: secure LLM APIs, embeddings, retrieval and RAG.");
+        addTerminalLine("Roadmap items are learning targets, not claimed current skills.", "terminal-muted");
 
     }
 
@@ -529,6 +544,10 @@ if (
 
                 break;
 
+            case "roadmap":
+                showRoadmap();
+                break;
+
             case "contact":
                 showContact();
                 break;
@@ -650,10 +669,7 @@ if (
 
     });
 
-
 }
-
-
 /* =========================================
    7. CUSTOM CURSOR
 ========================================= */
@@ -848,8 +864,6 @@ if (hasFinePointer && !prefersReducedMotion) {
     });
 
 }
-
-
 /* =========================================
    9. COMMAND PALETTE
 ========================================= */
