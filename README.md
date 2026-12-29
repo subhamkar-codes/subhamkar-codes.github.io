@@ -12,7 +12,7 @@ Aspiring Software Development Engineer focused on Full-Stack Engineering, with A
 Open `index.html` in a browser, or use VS Code Live Server.
 
 ## Existing assets to add
-The supplied HTML references `assets/images/subham-profile.jpg` and favicon files (`favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`). These image assets were not included in the supplied files. Copy them from your existing portfolio folder into the matching paths. The resume PDF should also be placed at `assets/documents/Subham_Kar_Resume.pdf`.
+The supplied HTML references `assets/images/subham-profile.jpg` and favicon files (`favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`).
 
 ## Deploy
 After testing, copy the updated files into your portfolio repository, review the changes, then commit and push to GitHub Pages.
